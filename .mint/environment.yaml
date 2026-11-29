@@ -1,0 +1,3 @@
+version: 1
+architecture: arm64
+rootfs_sha256: a3c18d2887d3d692d8b5fadedc543d6784e3e1dd722f2805a0ef7d9ea4443636
